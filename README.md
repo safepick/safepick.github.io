@@ -2,10 +2,11 @@
 
 **Right Equipment. Right Protection.**
 
-Panduan Alat Pelindung Diri (APD) berbahasa Indonesia sesuai situasi kerja: Nilai Ambang Batas (NAB) menurut Permenaker 5/2018, 9/2016 dan 11/2023, APD berfoto beserta cara pakai, kalkulator K3, dan daftar cek sebelum pakai.
+Panduan Alat Pelindung Diri (APD) berbahasa Indonesia sesuai situasi kerja: Nilai Ambang Batas (NAB) menurut Permenaker 5/2018, 9/2016 dan 11/2023, APD berfoto beserta cara pakai, kalkulator K3, daftar cek sebelum pakai, penilaian risiko dengan matriks 5 × 5, estimasi kebutuhan dan biaya APD, modul pelatihan dengan kuis, dan video tutorial.
 
 - Website: https://safepick.github.io/
 - Aplikasi: https://safepick.github.io/app/
+- Video tutorial: https://safepick.github.io/#tutorial
 
 Alat bantu edukasi K3; tidak menggantikan penilaian risiko, pengukuran resmi, SDS, atau keputusan Ahli K3.
 
